@@ -29,10 +29,3 @@
 
 [![Web](https://img.shields.io/badge/kanpaiwiki.com-C0392B?style=flat&logo=torbrowser&logoColor=white)](https://kanpaiwiki.com)
 <!-- Añade tu X / Discord / LinkedIn / email -->
-
----
-
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/1-repos-language.svg" height="160"/>
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="160"/>
-</p>
