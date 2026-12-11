@@ -33,6 +33,6 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jrav-dev&show_icons=true&hide_border=true&theme=transparent" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrav-dev&layout=compact&hide_border=true&theme=transparent" height="150"/>
+  <img src="./profile-summary-card-output/github_dark/1-repos-language.svg" height="160"/>
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="160"/>
 </p>
